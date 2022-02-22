@@ -1,0 +1,1 @@
+WHITE World consist in a post-apocalipse game
